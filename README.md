@@ -38,5 +38,5 @@ I'm a Software Engineering student at NUML (BSSE, 2024–2028) with hands-on exp
 WordPress Web Development · C++, Java & OOP · Database Fundamentals · Frontend Basics · Google Ads · Facebook Marketing · Data Annotation
 
 ## 📫 Connect With Me
-📧 hoorain.rx8@gmail.com<br>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hoorain-riaz-93401934a)
