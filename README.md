@@ -1,8 +1,8 @@
-# Hi, I'm Hoorr 👋
+# Hi, I'm Hoorain Riaz 👋
 
 **Software Engineering Student | Web Developer | WordPress & Elementor**
 
-I'm a BSSE student at NUML who enjoys turning ideas into clean, responsive and animated websites.
+I'm a Software Engineering student at NUML (BSSE, 2024–2028) with hands-on experience from an internship, freelance work and volunteering. I enjoy building functional, user-focused software and clean, responsive websites.
 
 ## 🚀 What I Do
 - Build and customize **WordPress / Elementor** websites
@@ -10,15 +10,18 @@ I'm a BSSE student at NUML who enjoys turning ideas into clean, responsive and a
 - Design wireframes and clickable prototypes in **Figma**
 
 ## 🛠️ Tools & Skills
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+**Languages:** C++ · Java · JavaScript · PHP · SQL · HTML · CSS<br>
+**Web:** WordPress · Elementor · Full-Stack (HTML/CSS + PHP) · AI-Assisted Development<br>
+**Database:** MySQL · ERD Design · Normalization<br>
+**Software Engineering:** OOP · UML · Requirement Documentation<br>
+**Tools:** VS Code · Dev C++ · Draw.io · GitHub · Linux · Figma · Canva<br>
+**Marketing:** Google Ads · Facebook Marketing
 
 ## 💼 Experience
-**Intern, Lumintro (3 months):** WordPress, full-stack, and web/AI development
+- **Software Development Intern, Lumintro (DHA Islamabad), 3 months:** business, construction and portfolio websites for clients; WordPress, PHP and AI-assisted development
+- **Freelancer & Digital Marketer (2023):** WordPress web design, Canva graphics, ad campaigns
+- **Data Annotation Specialist (2024, 10 months):** labeled data for AI model training
+- **Volunteer, Welfare & Community Service (12 weeks)**
 
 ## 📌 Featured Projects
 | Project | About |
@@ -26,6 +29,14 @@ I'm a BSSE student at NUML who enjoys turning ideas into clean, responsive and a
 | **Cooksy** | Ingredient-based recipe finder (HCI and Web Engineering project) |
 | **Digital Agency Website** | Elementor site with custom animated, responsive widgets |
 | **Portfolio Plugin** | Shortcode-based WordPress plugin with 3D animations |
+| **E-Learning Platform** | Requirements, UML diagrams and frontend design |
+| **Hospital Management System** | C++ console app for patients, scheduling and billing |
+| **ATM Management System** | Java simulation of core banking operations |
+| **Bug Squash Game** | Interactive mini-game in C++ |
+
+## 📜 Certifications
+WordPress Web Development · C++, Java & OOP · Database Fundamentals · Frontend Basics · Google Ads · Facebook Marketing · Data Annotation
 
 ## 📫 Connect With Me
+📧 hoorain.rx8@gmail.com<br>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hoorain-riaz-93401934a)
