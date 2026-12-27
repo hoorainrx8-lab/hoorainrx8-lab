@@ -26,7 +26,7 @@ I'm a Software Engineering student at NUML (BSSE, 2024–2028) with hands-on exp
 ## 📌 Featured Projects
 | Project | About |
 |---|---|
-| **[AH Wedding Cards](https://github.com/hoorainrx8-lab/ahweddingcards.store-website-)** | [🌐 Live wedding cards website](https://www.ahweddingcards.store) |
+| **[AH Wedding Cards](https://github.com/hoorainrx8-lab/ahweddingcards.store-website-)** | 3D wedding invitation store: preview, customize and order cards · [🌐 Live site](https://www.ahweddingcards.store) |
 | **[Cooksy](https://github.com/hoorainrx8-lab/cooksy-through-figma-ui-ux)** | Ingredient-based recipe finder: HCI wireframes and prototype in Figma (HCI and Web Engineering project) |
 | **[Bomb Timer Circuit](https://github.com/hoorainrx8-lab/DLD-PROJECT)** | Digital Logic Design (DLD) project built in Tinkercad |
 | **Digital Agency Website** | Elementor site with custom animated, responsive widgets |
